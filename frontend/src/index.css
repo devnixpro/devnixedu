@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brandPrimary: #12151C;
+  --color-brandAccent: #0077F5;
+  --color-brandBase: #FFFFFF;
+}
+
+body {
+  background-color: var(--color-brandBase);
+  color: var(--color-brandPrimary);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+@keyframes heroEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-entrance {
+  animation: heroEntrance 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
